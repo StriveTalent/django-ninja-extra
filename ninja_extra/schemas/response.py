@@ -2,9 +2,9 @@ from typing import Any, Dict, Generic, List, Optional, TypeVar
 
 from ninja import Schema
 from ninja.constants import NOT_SET
-from pydantic import validator
-from pydantic.generics import GenericModel
-from pydantic.networks import AnyHttpUrl
+from pydantic.v1 import validator
+from pydantic.v1.generics import GenericModel
+from pydantic.v1.networks import AnyHttpUrl
 
 T = TypeVar("T")
 

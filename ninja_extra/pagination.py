@@ -24,7 +24,7 @@ from ninja.constants import NOT_SET
 from ninja.pagination import LimitOffsetPagination, PageNumberPagination, PaginationBase
 from ninja.signature import is_async
 from ninja.types import DictStrAny
-from pydantic import Field
+from pydantic.v1 import Field
 
 from ninja_extra.conf import settings
 from ninja_extra.exceptions import NotFound

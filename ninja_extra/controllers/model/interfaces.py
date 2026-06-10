@@ -3,7 +3,7 @@ from abc import ABC, abstractmethod
 
 from django.db.models import Model as DjangoModel
 from django.db.models import QuerySet
-from pydantic import BaseModel as PydanticModel
+from pydantic.v1 import BaseModel as PydanticModel
 
 
 class ModelServiceBase(ABC):

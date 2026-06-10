@@ -2,7 +2,7 @@ import traceback
 import typing as t
 
 from django.db.models import Model, QuerySet
-from pydantic import BaseModel as PydanticModel
+from pydantic.v1 import BaseModel as PydanticModel
 
 from ninja_extra.exceptions import NotFound
 from ninja_extra.shortcuts import get_object_or_exception

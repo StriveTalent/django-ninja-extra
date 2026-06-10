@@ -10,8 +10,8 @@ from django.db.models import QuerySet
 from ninja import Query, Schema
 from ninja.pagination import PaginationBase
 from ninja.params import Body, Path
-from pydantic import UUID4, create_model
-from pydantic import BaseModel as PydanticModel
+from pydantic.v1 import UUID4, create_model
+from pydantic.v1 import BaseModel as PydanticModel
 
 from ninja_extra.permissions import BasePermission
 from ninja_extra.shortcuts import add_ninja_contribute_args

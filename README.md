@@ -28,8 +28,8 @@ Plus **Extra**:
 
 ### Requirements
 - Python >= 3.6
-- django >= 2.1 
-- pydantic >= 1.6 
+- django >= 2.1
+- pydantic >= 2.0
 - Django-Ninja >= 0.16.1
 
 Full documentation, [visit](https://eadwincode.github.io/django-ninja-extra/).
@@ -44,7 +44,7 @@ pip install django-ninja-extra
 ```
 After installation, add `ninja_extra` to your `INSTALLED_APPS`
 
-```Python 
+```Python
 INSTALLED_APPS = [
     ...,
     'ninja_extra',
@@ -78,12 +78,12 @@ class MathAPI:
     def divide(self, a: int, b: int):
         """Divides a by b"""
         return {"result": a / b}
-    
+
     @http_get('/multiple',)
     def multiple(self, a: int, b: int):
         """Multiples a with b"""
         return {"result": a * b}
-    
+
 api.register_controllers(
     MathAPI
 )
@@ -109,4 +109,3 @@ Now go to <a href="http://127.0.0.1:8000/api/docs" target="_blank">http://127.0.
 You will see the automatic interactive API documentation (provided by <a href="https://github.com/swagger-api/swagger-ui" target="_blank">Swagger UI</a>):
 
 ![Swagger UI](docs/images/ui_swagger_preview_readme.gif)
-

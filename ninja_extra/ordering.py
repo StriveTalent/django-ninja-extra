@@ -21,7 +21,7 @@ from django.db.models import QuerySet
 from ninja import Field, Query, Schema
 from ninja.constants import NOT_SET
 from ninja.signature import is_async
-from pydantic import BaseModel
+from pydantic.v1 import BaseModel
 
 from ninja_extra.conf import settings
 from ninja_extra.shortcuts import add_ninja_contribute_args

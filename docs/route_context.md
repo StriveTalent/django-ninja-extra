@@ -1,16 +1,16 @@
-**Django Ninja Extra** provides the RouteContext object, which is available throughout the request lifecycle. 
-This object holds essential properties for the route handler that will handle the request. 
-These properties include the Django `HttpRequest` object, a list of permission classes for the route handler, 
-a temporary response object used by Django-Ninja to construct the final response, 
-and kwargs and args required for calling the route function. 
+**Django Ninja Extra** provides the RouteContext object, which is available throughout the request lifecycle.
+This object holds essential properties for the route handler that will handle the request.
+These properties include the Django `HttpRequest` object, a list of permission classes for the route handler,
+a temporary response object used by Django-Ninja to construct the final response,
+and kwargs and args required for calling the route function.
 
-It's important to note that these properties are not set at the beginning of the request, 
-but rather become available as the request progresses through different stages, 
+It's important to note that these properties are not set at the beginning of the request,
+but rather become available as the request progresses through different stages,
 and before it reaches the route function execution.
 
 
 ```python
-from pydantic import BaseModel as PydanticModel, Field
+from pydantic.v1 import BaseModel as PydanticModel, Field
 
 class RouteContext(PydanticModel):
     """
@@ -29,7 +29,7 @@ class RouteContext(PydanticModel):
 
 ## How to Access `RouteContext`
 
-In Django Ninja Extra, the `RouteContext` object can be accessed within the **controller class** by using the `self.context` property. 
+In Django Ninja Extra, the `RouteContext` object can be accessed within the **controller class** by using the `self.context` property.
 This property is available at the instance level of the controller class, making it easy to access the properties and methods of the `RouteContext` object.
 
 For example.
@@ -53,7 +53,7 @@ class StoryBookSubscribeController(ControllerBase):
     def subscribe(self):
         user = self.context.request.user
         return {'message': 'Authenticated User From context', 'email': user.email}
-    
+
     @route.post(
         "/context",
         url_name="subscribe",
@@ -66,7 +66,7 @@ class StoryBookSubscribeController(ControllerBase):
 
 ```
 
-In the example, we can access the authenticated `user` object from the request object in the `self.context` property, which is available in the controller class. 
+In the example, we can access the authenticated `user` object from the request object in the `self.context` property, which is available in the controller class.
 This allows us to easily access the authenticated user's information
 
 ### Modifying Response Header with RouteContext
@@ -101,9 +101,9 @@ class StoryBookSubscribeController(ControllerBase):
 
 ## Using `RouteContext` in Schema
 
-There may be situations where you need to access the request object during schema validation. 
-Django Ninja Extra makes this easy by providing a way to resolve the `RouteContext` object during the request, 
-which can then be used to access the request object and any other necessary properties. 
+There may be situations where you need to access the request object during schema validation.
+Django Ninja Extra makes this easy by providing a way to resolve the `RouteContext` object during the request,
+which can then be used to access the request object and any other necessary properties.
 This allows you to use the context of the request within the validation process, making it more flexible and powerful.
 
 For example:
@@ -114,7 +114,7 @@ from django.urls import reverse
 from ninja_extra import service_resolver
 from ninja_extra.controllers import RouteContext
 from ninja import ModelSchema
-from pydantic import AnyHttpUrl, validator
+from pydantic.v1 import AnyHttpUrl, validator
 
 
 class StoreBookSchema(ModelSchema):
@@ -133,7 +133,7 @@ class StoreBookSchema(ModelSchema):
         return context.request.build_absolute_uri(value)
 ```
 
-In the example above, we used the `service_resolver`, a dependency injection utility function, to resolve the `RouteContext` object. 
-This gave us access to the request object, which we used to construct a full URL for our store details. 
-By using the `service_resolver` to access the RouteContext, we can easily access the request object, 
+In the example above, we used the `service_resolver`, a dependency injection utility function, to resolve the `RouteContext` object.
+This gave us access to the request object, which we used to construct a full URL for our store details.
+By using the `service_resolver` to access the RouteContext, we can easily access the request object,
 and use it to gather any necessary information during the validation process.

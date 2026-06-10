@@ -2,8 +2,8 @@ from typing import Any, Dict, Generic, List, Optional, Set, Type, Union
 
 from django.db.models import Model
 from ninja.pagination import PaginationBase
-from pydantic import BaseModel as PydanticModel
-from pydantic import Field, validator
+from pydantic.v1 import BaseModel as PydanticModel
+from pydantic.v1 import Field, validator
 
 try:
     from ninja_schema.errors import ConfigError

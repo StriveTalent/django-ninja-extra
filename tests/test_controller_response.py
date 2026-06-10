@@ -1,7 +1,7 @@
 import uuid
 
 import pytest
-from pydantic import BaseModel
+from pydantic.v1 import BaseModel
 
 from ninja_extra.controllers.response import (
     ControllerResponse,

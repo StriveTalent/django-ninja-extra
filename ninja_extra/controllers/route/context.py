@@ -3,8 +3,8 @@ from typing import Any, List, Optional, Union
 from django.http import HttpResponse
 from django.http.request import HttpRequest
 from ninja.types import DictStrAny
-from pydantic import BaseModel as PydanticModel
-from pydantic import Field
+from pydantic.v1 import BaseModel as PydanticModel
+from pydantic.v1 import Field
 
 from ninja_extra.types import PermissionType
 
