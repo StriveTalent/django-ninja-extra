@@ -1,11 +1,11 @@
 import django
 import pytest
 from django.conf import settings
-from ninja.security import APIKeyCookie
-from ninja.testing import TestAsyncClient, TestClient
+from ninja_v0.security import APIKeyCookie
+from ninja_v0.testing import TestAsyncClient, TestClient
 
-from ninja_extra import NinjaExtraAPI, exceptions
-from ninja_extra.security import (
+from ninja_extra_v0 import NinjaExtraAPI, exceptions
+from ninja_extra_v0.security import (
     AsyncAPIKeyCookie,
     AsyncAPIKeyHeader,
     AsyncAPIKeyQuery,

@@ -3,11 +3,11 @@ from contextlib import contextmanager
 
 import django
 import pytest
-from ninja.testing import TestAsyncClient, TestClient
+from ninja_v0.testing import TestAsyncClient, TestClient
 
-from ninja_extra import NinjaExtraAPI
-from ninja_extra.conf import settings
-from ninja_extra.throttling import DynamicRateThrottle, throttle
+from ninja_extra_v0 import NinjaExtraAPI
+from ninja_extra_v0.conf import settings
+from ninja_extra_v0.throttling import DynamicRateThrottle, throttle
 
 from .sample_models import (
     ThrottlingMockUser,

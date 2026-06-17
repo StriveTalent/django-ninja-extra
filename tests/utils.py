@@ -1,7 +1,7 @@
 from functools import wraps
 from unittest.mock import patch
 
-from ninja.signature import is_async
+from ninja_v0.signature import is_async
 
 
 class FakeAuth:

@@ -3,11 +3,11 @@ from unittest.mock import Mock
 import django
 import pytest
 from django.contrib.auth.models import AnonymousUser, User
-from ninja import Schema
-from ninja.constants import NOT_SET
+from ninja_v0 import Schema
+from ninja_v0.constants import NOT_SET
 
-from ninja_extra import api_controller, permissions, route
-from ninja_extra.controllers import (
+from ninja_extra_v0 import api_controller, permissions, route
+from ninja_extra_v0.controllers import (
     AsyncRouteFunction,
     Detail,
     Id,
@@ -15,13 +15,13 @@ from ninja_extra.controllers import (
     RouteFunction,
     RouteInvalidParameterException,
 )
-from ninja_extra.controllers.base import get_all_controller_route_function
-from ninja_extra.controllers.route.context import (
+from ninja_extra_v0.controllers.base import get_all_controller_route_function
+from ninja_extra_v0.controllers.route.context import (
     RouteContext,
     get_route_execution_context,
 )
-from ninja_extra.exceptions import PermissionDenied
-from ninja_extra.permissions import AllowAny
+from ninja_extra_v0.exceptions import PermissionDenied
+from ninja_extra_v0.permissions import AllowAny
 
 from .schemas import UserSchema
 from .utils import FakeAuth

@@ -1,4 +1,4 @@
-from ninja_extra.status import (
+from ninja_extra_v0.status import (
     is_client_error,
     is_informational,
     is_redirect,

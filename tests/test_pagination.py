@@ -2,11 +2,11 @@ import inspect
 
 import django
 import pytest
-from ninja import Schema
+from ninja_v0 import Schema
 
-from ninja_extra import NinjaExtraAPI, api_controller, route
-from ninja_extra.controllers import RouteFunction
-from ninja_extra.pagination import (
+from ninja_extra_v0 import NinjaExtraAPI, api_controller, route
+from ninja_extra_v0.controllers import RouteFunction
+from ninja_extra_v0.pagination import (
     AsyncPaginatorOperation,
     PageNumberPagination,
     PageNumberPaginationExtra,
@@ -14,7 +14,7 @@ from ninja_extra.pagination import (
     PaginatorOperation,
     paginate,
 )
-from ninja_extra.testing import TestAsyncClient, TestClient
+from ninja_extra_v0.testing import TestAsyncClient, TestClient
 
 ITEMS = list(range(100))
 

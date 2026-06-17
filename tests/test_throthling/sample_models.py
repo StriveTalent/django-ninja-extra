@@ -1,4 +1,4 @@
-from ninja_extra.throttling import UserRateThrottle
+from ninja_extra_v0.throttling import UserRateThrottle
 
 
 class User3SecRateThrottle(UserRateThrottle):

@@ -1,7 +1,7 @@
 from django.contrib import admin
 from django.urls import path
 
-from ninja_extra import NinjaExtraAPI
+from ninja_extra_v0 import NinjaExtraAPI
 
 from .controllers import EventController
 

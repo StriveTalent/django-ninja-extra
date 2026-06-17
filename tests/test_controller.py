@@ -5,7 +5,7 @@ import django
 import pytest
 from django.contrib.auth.models import Group
 
-from ninja_extra import (
+from ninja_extra_v0 import (
     NinjaExtraAPI,
     api_controller,
     exceptions,
@@ -13,10 +13,10 @@ from ninja_extra import (
     http_post,
     testing,
 )
-from ninja_extra.controllers import ControllerBase, RouteContext, RouteFunction
-from ninja_extra.controllers.base import APIController, get_route_functions
-from ninja_extra.controllers.response import Detail, Id, Ok
-from ninja_extra.permissions.common import AllowAny
+from ninja_extra_v0.controllers import ControllerBase, RouteContext, RouteFunction
+from ninja_extra_v0.controllers.base import APIController, get_route_functions
+from ninja_extra_v0.controllers.response import Detail, Id, Ok
+from ninja_extra_v0.permissions.common import AllowAny
 
 from .schemas import UserSchema
 from .utils import AsyncFakeAuth, FakeAuth

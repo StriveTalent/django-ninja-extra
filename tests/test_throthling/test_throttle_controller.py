@@ -2,11 +2,11 @@ import uuid
 
 import pytest
 
-from ninja_extra import ControllerBase, api_controller, http_get
-from ninja_extra.conf import settings
-from ninja_extra.constants import THROTTLED_FUNCTION
-from ninja_extra.testing import TestClient
-from ninja_extra.throttling import DynamicRateThrottle, throttle
+from ninja_extra_v0 import ControllerBase, api_controller, http_get
+from ninja_extra_v0.conf import settings
+from ninja_extra_v0.constants import THROTTLED_FUNCTION
+from ninja_extra_v0.testing import TestClient
+from ninja_extra_v0.throttling import DynamicRateThrottle, throttle
 
 from .sample_models import ThrottlingMockUser
 

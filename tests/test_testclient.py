@@ -1,8 +1,8 @@
 import django
 import pytest
 
-from ninja_extra import Router
-from ninja_extra.testing import TestAsyncClient, TestClient
+from ninja_extra_v0 import Router
+from ninja_extra_v0.testing import TestAsyncClient, TestClient
 
 router = Router(tags=["Some Tag"])
 

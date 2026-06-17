@@ -1,8 +1,8 @@
 import pytest
-from ninja.testing import TestClient
+from ninja_v0.testing import TestClient
 
-from ninja_extra import NinjaExtraAPI, Router
-from ninja_extra.operation import PathView
+from ninja_extra_v0 import NinjaExtraAPI, Router
+from ninja_extra_v0.operation import PathView
 
 from .schemas import UserSchema
 

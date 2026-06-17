@@ -2,8 +2,8 @@ import sys
 
 import pytest
 
-from ninja_extra.generic import GenericType
-from ninja_extra.schemas.response import (
+from ninja_extra_v0.generic import GenericType
+from ninja_extra_v0.schemas.response import (
     DetailSchema,
     IdSchema,
     NinjaPaginationResponseSchema,

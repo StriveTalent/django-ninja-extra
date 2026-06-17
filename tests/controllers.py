@@ -2,9 +2,9 @@ from datetime import date
 from typing import List
 
 from django.shortcuts import get_object_or_404
-from ninja import Schema
+from ninja_v0 import Schema
 
-from ninja_extra import api_controller, http_get, http_post
+from ninja_extra_v0 import api_controller, http_get, http_post
 
 from .models import Event
 

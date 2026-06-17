@@ -1,6 +1,6 @@
 import pytest
 
-from ninja_extra.lazy import LazyStrImport
+from ninja_extra_v0.lazy import LazyStrImport
 
 
 class TestLazyClassImport:

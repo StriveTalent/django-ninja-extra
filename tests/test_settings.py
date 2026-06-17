@@ -1,7 +1,7 @@
 import pytest
 from pydantic import ValidationError
 
-from ninja_extra.conf import settings
+from ninja_extra_v0.conf import settings
 
 
 class CustomPaginationImport:

@@ -1,5 +1,5 @@
-from ninja_extra import ControllerBase, api_controller
-from ninja_extra.controllers.registry import ControllerRegistry
+from ninja_extra_v0 import ControllerBase, api_controller
+from ninja_extra_v0.controllers.registry import ControllerRegistry
 
 
 @api_controller

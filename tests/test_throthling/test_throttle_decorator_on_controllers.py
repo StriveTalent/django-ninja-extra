@@ -3,10 +3,10 @@ import uuid
 import django
 import pytest
 
-from ninja_extra import api_controller, http_get, throttle
-from ninja_extra.conf import settings
-from ninja_extra.testing import TestAsyncClient, TestClient
-from ninja_extra.throttling import DynamicRateThrottle
+from ninja_extra_v0 import api_controller, http_get, throttle
+from ninja_extra_v0.conf import settings
+from ninja_extra_v0.testing import TestAsyncClient, TestClient
+from ninja_extra_v0.throttling import DynamicRateThrottle
 
 from .sample_models import ThrottlingMockUser, User3SecRateThrottle
 

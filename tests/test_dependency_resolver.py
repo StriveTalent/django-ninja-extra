@@ -7,12 +7,12 @@ from django.core.exceptions import ImproperlyConfigured
 from django.test import override_settings
 from injector import Binder, Injector, Module
 
-from ninja_extra.dependency_resolver import (
+from ninja_extra_v0.dependency_resolver import (
     get_injector,
     register_injector_modules,
     service_resolver,
 )
-from ninja_extra.modules import NinjaExtraModule
+from ninja_extra_v0.modules import NinjaExtraModule
 
 
 class MyServiceModule(Module):

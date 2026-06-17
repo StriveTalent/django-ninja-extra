@@ -3,8 +3,8 @@ from unittest import mock
 import pytest
 from django.core.exceptions import ImproperlyConfigured
 
-from ninja_extra import NinjaExtraAPI, api_controller, http_get
-from ninja_extra.controllers.registry import ControllerRegistry
+from ninja_extra_v0 import NinjaExtraAPI, api_controller, http_get
+from ninja_extra_v0.controllers.registry import ControllerRegistry
 
 
 @api_controller

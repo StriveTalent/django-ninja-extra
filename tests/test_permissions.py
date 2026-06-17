@@ -4,7 +4,7 @@ from unittest.mock import Mock
 import pytest
 from django.contrib.auth.models import AnonymousUser, User
 
-from ninja_extra import permissions
+from ninja_extra_v0 import permissions
 
 anonymous_request = Mock()
 anonymous_request.user = AnonymousUser()
